@@ -32,13 +32,3 @@ Gosto de quebrar a cabeça buscando soluções inovadoras e aprender um pouco ma
   <a href="https://www.linkedin.com/in/alisson-g-lima/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 
 </p>
-
-### 📊 Estatísticas:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=alisson-g-lima&show_icons=true&bg_color=fff0f5&title_color=ff69b4&text_color=4a4a4a&icon_color=ff69b4&border_color=ffb6c1" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=alisson-g-lima&layout=compact&bg_color=fff0f5&title_color=ff69b4&text_color=4a4a4a&border_color=ffb6c1" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=alisson-g-lima&background=fce4ec&border=f8bbd0&ring=ec407a&fire=f48fb1&currStreakLabel=4a148c&sideNums=4a148c&currStreakNum=ec407a&dates=6a1b9a&sideLabels=ec407a" height="165"/>
-</p>
